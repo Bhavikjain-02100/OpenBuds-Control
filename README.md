@@ -4,6 +4,10 @@ An unofficial, lightweight, standalone Windows desktop companion for **realme, O
 
 > **Disclaimer:** OpenBuds Control is an independent open-source project and is **not** affiliated with, endorsed by, or associated with realme, OnePlus, OPPO, or DIZO. All product names and trademarks belong to their respective owners.
 
+> **Testing Status & AI Authorship:**
+> - **Initial Testing Only:** Only initial testing of working with earbuds has happened so far — nothing beyond initial verification has been completed yet (broad real-world testing across other models and edge cases is still pending).
+> - **Made by Google Antigravity (AI) with User Inputs:** Everything in this project — the entire codebase, UI design, icon integration, documentation, and standalone packaging — was made by AI (**Google Antigravity**) based on user inputs, requirements, and iterative feedback.
+
 ---
 
 ## Features
@@ -21,9 +25,9 @@ An unofficial, lightweight, standalone Windows desktop companion for **realme, O
 
 ## Download & Run
 
-1. Go to [**Releases**](../../releases) and download **`OpenBuds Control.exe`**.
+1. Go to [**Releases**](../../releases) and download **`OpenBuds.Control.exe`**.
 2. Turn **Bluetooth ON** in Windows and pair your earbuds (open the charging case lid or wear an earbud).
-3. Double-click **`OpenBuds Control.exe`**.
+3. Double-click **`OpenBuds.Control.exe`**.
 
 > **Note on Windows SmartScreen:** Because the executable is self-compiled and unsigned, Windows may display *"Windows protected your PC"*. Click **More info → Run anyway**, or inspect the source code and build it yourself using `build.bat`.
 
@@ -44,7 +48,7 @@ This compiles `OpenBuds Control.exe` cleanly into the parent directory.
 ## Credits & Acknowledgments
 
 - Protocol interoperability and model capability mappings were informed by community reverse-engineering efforts in [spizganed/QuickBuds](https://github.com/spizganed/QuickBuds) and [udaysinh-git/realme-buds-desktop](https://github.com/udaysinh-git/realme-buds-desktop).
-- Built collaboratively using **Google Antigravity**.
+- Everything in this project (code, UI, protocol implementation, documentation, and packaging) was made by **Google Antigravity (AI)** from user inputs and feedback.
 
 ## License
 
