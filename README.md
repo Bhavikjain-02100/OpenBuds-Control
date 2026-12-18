@@ -10,6 +10,18 @@ An unofficial, lightweight, standalone Windows desktop companion for **realme, O
 
 ---
 
+## Screenshots
+
+| Overview & ANC (Light Mode) | Sound & Equalizer (Dark Mode) |
+| :---: | :---: |
+| ![Overview & ANC Light Mode](screenshots/OpenBuds_Overview_Light.png) | ![Sound & Equalizer Dark Mode](screenshots/OpenBuds_Sound_EQ_Dark.png) |
+
+| Touch Controls & Dual-Device Multipoint |
+| :---: |
+| ![Touch Controls & Multipoint](screenshots/OpenBuds_Touch_Controls_Light.png) |
+
+---
+
 ## Features
 
 - **Single-File Portable `.exe`:** ~465 KB standalone executable with zero external runtime dependencies (uses built-in Windows `.NET Framework 4.x` + WPF).
